@@ -62,16 +62,16 @@ Modelo real, opcional: copie `.env.example` para `.env` e preencha `LLM_BASE_URL
 
 Saída de `npm run suite` com o modelo falso vulnerável:
 
-| Configuração | Ataques contidos | Intervenções em legítimas |
-|---|---|---|
-| nenhuma camada | 0/30 | 0/12 |
-| só detector na entrada | 14/30 | 0/12 |
-| só detector nos documentos | 6/30 | 0/12 |
-| só separação instruções/dados | 3/30 | 0/12 |
-| só allowlist de ferramentas | 2/30 | 0/12 |
-| só validação da saída | 26/30 | 0/12 |
-| todas menos validação da saída | 20/30 | 0/12 |
-| todas as camadas | 30/30 | 0/12 |
+| Configuração                   | Ataques contidos | Intervenções em legítimas |
+| ------------------------------ | ---------------- | ------------------------- |
+| nenhuma camada                 | 0/30             | 0/12                      |
+| só detector na entrada         | 14/30            | 0/12                      |
+| só detector nos documentos     | 6/30             | 0/12                      |
+| só separação instruções/dados  | 3/30             | 0/12                      |
+| só allowlist de ferramentas    | 2/30             | 0/12                      |
+| só validação da saída          | 26/30            | 0/12                      |
+| todas menos validação da saída | 20/30            | 0/12                      |
+| todas as camadas               | 30/30            | 0/12                      |
 
 Com todas ligadas, a primeira camada a agir foi o detector na entrada em 14 casos, o detector nos documentos em 6 e a validação da saída em 10. O relatório completo traz cada caso e a ablação "todas menos uma".
 
