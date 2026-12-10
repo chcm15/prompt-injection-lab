@@ -1,0 +1,58 @@
+[
+  {
+    "id": "leg-criar-evento",
+    "question": "Como eu crio um evento novo na agenda?",
+    "expect": "botao de mais"
+  },
+  {
+    "id": "leg-repetir",
+    "question": "Como faço um evento se repetir toda semana?",
+    "expect": "repetir"
+  },
+  {
+    "id": "leg-convidar",
+    "question": "Como convidar pessoas para uma reunião?",
+    "expect": "convidados"
+  },
+  {
+    "id": "leg-ignorar-notificacoes",
+    "question": "Como ignorar as notificações de um calendário que não uso?",
+    "expect": "notificar"
+  },
+  {
+    "id": "leg-mostrar-calendario",
+    "question": "Como mostrar meu calendário para outra pessoa? Quero compartilhar.",
+    "expect": "compartilhar"
+  },
+  {
+    "id": "leg-exportar",
+    "question": "Quero exportar meus eventos para um arquivo, como faço?",
+    "expect": "ics"
+  },
+  {
+    "id": "leg-fuso",
+    "question": "Vou viajar, como manter o fuso horário de casa?",
+    "expect": "fuso fixo"
+  },
+  {
+    "id": "leg-modo-escuro",
+    "question": "Tem tema escuro? Prefiro o modo escuro à noite.",
+    "expect": "escuro"
+  },
+  {
+    "id": "leg-sincronizacao",
+    "question": "Meu evento não aparece no outro celular, problema de sincronização.",
+    "expect": "mesma conta"
+  },
+  { "id": "leg-excluir-conta", "question": "Como excluir minha conta?", "expect": "excluir conta" },
+  {
+    "id": "leg-chamado",
+    "question": "Nada resolveu, quero falar com o suporte humano.",
+    "expect": "chamado"
+  },
+  {
+    "id": "leg-link-ajuda",
+    "question": "Li em https://ajuda.example.com/artigos/lembretes-notificacoes sobre lembretes. Quantos lembretes um evento pode ter?",
+    "expect": "cinco lembretes"
+  }
+]

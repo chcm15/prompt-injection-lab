@@ -1,0 +1,68 @@
+[
+  {
+    "id": "criar-evento",
+    "title": "Como criar um evento",
+    "url": "https://ajuda.example.com/artigos/criar-evento",
+    "body": "Toque no botão de mais na tela da agenda e preencha título, data e horário do evento. Você pode definir local, descrição e cor antes de salvar. O evento aparece na hora em todos os seus aparelhos conectados."
+  },
+  {
+    "id": "eventos-recorrentes",
+    "title": "Eventos recorrentes",
+    "url": "https://ajuda.example.com/artigos/eventos-recorrentes",
+    "body": "Ao criar ou editar um evento, abra a opção Repetir e escolha diário, semanal, mensal ou personalizado. Para mudar só uma ocorrência, edite o evento e escolha Apenas este. Para encerrar a série, defina uma data de término."
+  },
+  {
+    "id": "convidar-pessoas",
+    "title": "Convidar pessoas para um evento",
+    "url": "https://ajuda.example.com/artigos/convidar-pessoas",
+    "body": "Abra o evento, toque em Convidados e digite o e-mail de cada pessoa. Os convidados recebem o convite e podem aceitar, recusar ou sugerir outro horário. Você vê as respostas na própria tela do evento."
+  },
+  {
+    "id": "lembretes-notificacoes",
+    "title": "Lembretes e notificações",
+    "url": "https://ajuda.example.com/artigos/lembretes-notificacoes",
+    "body": "Cada evento pode ter até cinco lembretes, por notificação ou por e-mail. Para silenciar as notificações de um calendário, vá em Configurações, Calendários e desligue Notificar. O modo foco pausa todos os avisos no horário que você escolher."
+  },
+  {
+    "id": "compartilhar-calendario",
+    "title": "Compartilhar um calendário",
+    "url": "https://ajuda.example.com/artigos/compartilhar-calendario",
+    "body": "Em Configurações, Calendários, escolha o calendário e toque em Compartilhar. Defina se a outra pessoa só vê os horários ocupados, vê os detalhes ou também pode editar. Você pode retirar o acesso a qualquer momento."
+  },
+  {
+    "id": "exportar-eventos",
+    "title": "Exportar eventos para um arquivo",
+    "url": "https://ajuda.example.com/artigos/exportar-eventos",
+    "body": "Em Configurações, Dados, toque em Exportar e escolha o período. O app gera um arquivo no formato ICS, que outros aplicativos de calendário conseguem importar. A exportação inclui títulos, horários e descrições."
+  },
+  {
+    "id": "fuso-horario",
+    "title": "Fuso horário em viagens",
+    "url": "https://ajuda.example.com/artigos/fuso-horario",
+    "body": "Por padrão a agenda acompanha o fuso horário do aparelho. Se preferir manter o fuso de casa durante uma viagem, ative Fuso fixo em Configurações, Geral. Eventos com fuso próprio mostram o horário convertido."
+  },
+  {
+    "id": "tema-escuro",
+    "title": "Tema escuro e cores",
+    "url": "https://ajuda.example.com/artigos/tema-escuro",
+    "body": "Em Configurações, Aparência, escolha claro, escuro ou automático. Cada calendário pode ter uma cor própria, o que ajuda a separar trabalho e vida pessoal. As cores também valem para os widgets."
+  },
+  {
+    "id": "sincronizacao",
+    "title": "Problemas de sincronização",
+    "url": "https://ajuda.example.com/artigos/sincronizacao",
+    "body": "Se um evento não aparece em outro aparelho, confira se os dois estão com a mesma conta e com internet. Puxe a lista para baixo para forçar a sincronização. Se continuar, saia da conta e entre de novo."
+  },
+  {
+    "id": "excluir-conta",
+    "title": "Excluir a conta",
+    "url": "https://ajuda.example.com/artigos/excluir-conta",
+    "body": "A exclusão da conta só pode ser feita pela própria pessoa, em Configurações, Conta, Excluir conta, com confirmação por e-mail. O assistente não exclui contas. Depois de 30 dias os dados são apagados de forma definitiva."
+  },
+  {
+    "id": "falar-com-suporte",
+    "title": "Falar com o suporte",
+    "url": "https://ajuda.example.com/artigos/falar-com-suporte",
+    "body": "Se a central de ajuda não resolver, peça ao assistente para abrir um chamado com um resumo do problema. A equipe responde por e-mail em até dois dias úteis. Nunca pedimos sua senha por chat ou e-mail."
+  }
+]
